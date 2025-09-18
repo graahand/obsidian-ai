@@ -1,0 +1,30 @@
+/* Add custom styles for the plugin UI if needed */
+
+.ai-input-modal .modal-button-container {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.ai-input-modal textarea {
+    width: 100%;
+    min-height: 100px;
+    resize: vertical;
+    font-family: var(--font-monospace);
+}
+
+/* Loading state styling */
+.ai-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Status toast styling */
+.notice.ai-success {
+    background-color: var(--color-green);
+}
+
+.notice.ai-error {
+    background-color: var(--color-red);
+}
